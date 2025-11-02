@@ -1,0 +1,47 @@
+# FastAPI Backend Dependencies
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# AI & LLM
+openai
+langchain
+langchain-openai
+langchain-community
+
+# Vector Database
+pinecone-client
+faiss-cpu>=1.8.0
+chromadb
+
+# Web Scraping & Data Processing
+beautifulsoup4
+requests
+lxml
+html2text
+
+# Database
+sqlalchemy
+psycopg2-binary
+alembic
+
+# WhatsApp Integration
+twilio
+
+# Utilities
+python-dotenv
+python-multipart
+httpx
+aiofiles
+
+# CORS & Security
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Monitoring & Logging
+loguru
+
+# Testing
+pytest
+pytest-asyncio
